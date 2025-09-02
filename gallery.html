@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&amp;family=Poppins:wght@400;500;700;900&amp;family=Lato:wght@400;700&amp;family=Nunito+Sans:wght@400;700&amp;display=swap"
+        rel="stylesheet" />
+    <title>Gallery | Acconite PG in Ajmer</title>
+    <meta name="description"
+        content="Explore photos of our clean rooms, modern common areas, dining facilities, and secure premises at Acconite PG.">
+    <link
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>"
+        rel="icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style type="text/tailwindcss">
+        :root {
+            --primary-color: #0a2647;
+            --secondary-color: #ffb100;
+        }
+        body {
+            font-family: "Nunito Sans", sans-serif;
+            color: var(--primary-color);
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: "Montserrat", sans-serif;
+        }
+        header.scrolled {
+            @apply bg-white/95 backdrop-blur-sm shadow-lg;
+        }
+        /* Simple fade-in animation for lightbox */
+        .lightbox-fade-in {
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <a href="https://wa.me/917976897787" target="_blank" rel="noopener noreferrer"
+        class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-transform transform hover:scale-110">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.31 20.6C8.75 21.42 10.36 21.88 12.04 21.88C17.5 21.88 21.95 17.43 21.95 11.97C21.95 9.3 20.92 6.81 19.13 4.99C17.35 3.21 14.86 2.13 12.19 2.13L12.04 2ZM12.04 3.67C16.56 3.67 20.28 7.39 20.28 11.91C20.28 16.43 16.56 20.15 12.04 20.15C10.56 20.15 9.14 19.78 7.91 19.07L7.25 18.66L4.83 19.29L5.47 16.96L5.03 16.27C4.24 14.94 3.8 13.43 3.8 11.91C3.8 7.39 7.52 3.67 12.04 3.67ZM8.86 7.29C8.64 7.29 8.43 7.3 8.24 7.71C8.06 8.12 7.41 9.03 7.41 10.1C7.41 11.17 8.26 12.18 8.42 12.37C8.58 12.56 10.27 15.17 12.96 16.29C15.11 17.17 15.69 16.96 16.11 16.9C16.54 16.83 17.51 16.26 17.72 15.63C17.93 15 17.93 14.49 17.85 14.38C17.77 14.27 17.61 14.21 17.35 14.09C17.09 13.97 15.71 13.28 15.45 13.18C15.19 13.08 15.03 13.02 14.87 13.33C14.71 13.64 14.15 14.21 14 14.38C13.85 14.55 13.7 14.58 13.44 14.46C13.18 14.34 12.1 13.97 10.82 12.82C9.83 11.91 9.17 10.81 8.99 10.5C8.81 10.19 8.95 10.06 9.08 9.93C9.2 9.81 9.35 9.62 9.48 9.47C9.61 9.32 9.66 9.21 9.77 9C9.88 8.79 9.82 8.62 9.74 8.49C9.66 8.36 9.1 7.41 8.86 7.29Z" />
+        </svg>
+    </a>
+
+    <div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- Header -->
+            <!-- Header -->
+            <header id="header"
+                class="fixed top-0 left-0 right-0 z-40 flex items-center justify-between whitespace-nowrap px-4 sm:px-10 py-3 transition-all duration-300">
+                <a href="index.html" class="flex items-center gap-3 text-[var(--primary-color)]">
+                    <svg class="h-8 w-8 text-[var(--secondary-color)]" fill="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L1 9L12 16L23 9L12 2ZM12 17.5L3 11.5L12 5.5L21 11.5L12 17.5Z"></path>
+                    </svg>
+                    <h2 class="text-2xl font-bold">Acconite PG</h2>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center gap-8">
+                    <nav class="flex items-center gap-6 text-base font-medium text-[var(--primary-color)]">
+                        <a class="hover:text-[var(--secondary-color)] transition-colors" href="index.html">Home</a>
+                        <a class="hover:text-[var(--secondary-color)] transition-colors" href="about.html">About Us</a>
+                        <a class="hover:text-[var(--secondary-color)] transition-colors" href="facilities.html">Facilities</a>
+                        <a class="text-[var(--secondary-color)] font-semibold" href="gallery.html">Gallery</a>
+                        <a class="hover:text-[var(--secondary-color)] transition-colors" href="contact.html">Contact Us</a>
+                    </nav>
+                    <a href="#contact-form"
+                        class="flex min-w-[100px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-6 bg-[var(--secondary-color)] text-[var(--primary-color)] text-base font-bold shadow-lg hover:bg-yellow-500 transition-colors">
+                        <span class="truncate">Schedule a Visit</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-[var(--primary-color)] focus:outline-none">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </header>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden fixed top-[68px] left-0 w-full bg-white shadow-lg z-30">
+                <nav class="flex flex-col items-center gap-4 text-base font-medium text-[var(--primary-color)] p-5">
+                    <a class="hover:text-[var(--secondary-color)] transition-colors" href="index.html">Home</a>
+                    <a class="hover:text-[var(--secondary-color)] transition-colors" href="about.html">About Us</a>
+                    <a class="hover:text-[var(--secondary-color)] transition-colors" href="facilities.html">Facilities</a>
+                    <a class="hover:text-[var(--secondary-color)] transition-colors" href="gallery.html">Gallery</a>
+                    <a class="text-[var(--secondary-color)] font-semibold" href="contact.html">Contact Us</a>
+                    <a href="#contact-form"
+                        class="w-full text-center mt-2 flex min-w-[100px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-6 bg-[var(--secondary-color)] text-[var(--primary-color)] text-base font-bold shadow-lg hover:bg-yellow-500 transition-colors">
+                        <span class="truncate">Schedule a Visit</span>
+                    </a>
+                </nav>
+            </div>
+
+            <main class="flex-1 pt-16">
+                <!-- Page Header -->
+                <section class="bg-[var(--primary-color)] text-white py-20 text-center">
+                    <div class="container mx-auto px-4">
+                        <h1 class="text-4xl sm:text-5xl font-bold text-white mb-4"
+                            style="font-family: 'Poppins', sans-serif;">Photo Gallery</h1>
+                        <p class="text-xl max-w-3xl mx-auto text-gray-300" style="font-family: 'Lato', sans-serif;">
+                            A Glimpse Into Your New Home.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Gallery Grid -->
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                    <div class="space-y-16">
+                        <!-- Rooms Section -->
+                        <section id="our-rooms">
+                            <h3 class="text-3xl font-bold mb-6">Our Rooms</h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                                <a href="Assets/double.jpg" class="gallery-item group block overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300 cursor-pointer">
+                                    <img src="Assets/double.jpg" alt="Student Room 1" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+                                </a>
+                                <a href="Assets/triple.jpg" class="gallery-item group block overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300 cursor-pointer">
+                                    <img src="Assets/triple.jpg" alt="Student Room 2" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+                                </a>
+                                <a href="Assets/triple2.jpg" class="gallery-item group block overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300 cursor-pointer">
+                                    <img src="Assets/triple2.jpg" alt="Student Room 3" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+                                </a>
+                            </div>
+                        </section>
+
+                        <!-- Common Areas Section -->
+                        <section id="common-areas">
+                            <h3 class="text-3xl font-bold mb-6">Common Areas</h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <a href="Assets/outside2.jpg" class="gallery-item group block overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300 cursor-pointer">
+                                    <img src="Assets/outside2.jpg" alt="Study Hall" class="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-110">
+                                </a>
+                                <a href="Assets/outside3.jpg" class="gallery-item group block overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300 cursor-pointer">
+                                    <img src="Assets/outside3.jpg" alt="Lounge Area" class="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-110">
+                                </a>
+                            </div>
+                        </section>
+
+                         <!-- Dining & Food Section -->
+                        <section id="dining-food">
+                            <h3 class="text-3xl font-bold mb-6">Food</h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                                <a href="Assets/Food1.jpg" class="gallery-item group block overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300 cursor-pointer">
+                                    <img src="Assets/Food1.jpg" alt="Dining Area 1" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+                                </a>
+                                 <a href="Assets/food1.jpg" class="gallery-item group block overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300 cursor-pointer">
+                                    <img src="Assets/food1.jpg" alt="Dining Area 2" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+                                </a>
+                                 <a href="Assets/food3.jpg" class="gallery-item group block overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300 cursor-pointer">
+                                    <img src="Assets/food3.jpg" alt="Healthy Meal 1" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+                                </a>
+
+                            </div>
+                        </section>
+
+                         <!-- Exterior & Security Section -->
+                        <section id="exterior-security">
+                            <h3 class="text-3xl font-bold mb-6">Exterior</h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <a href="Assets/outside.jpg" class="gallery-item group block overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300 cursor-pointer">
+                                    <img src="Assets/banner.avif" alt="PG Building Exterior" class="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-110">
+                                </a>
+                                <a href="Assets/branchA2.jpg" class="gallery-item group block overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300 cursor-pointer">
+                                    <img src="Assets/branchA2.jpg" alt="CCTV Security" class="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-110">
+                                </a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+
+                <!-- CTA Section -->
+                 <section id="contact" class="bg-[var(--primary-color)] text-white py-20">
+                    <div class="container mx-auto px-4 text-center">
+                        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                            Like What You See?
+                        </h2>
+                        <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
+                            Schedule a visit to experience the quality and comfort of Acconite PG in person. We'd love to show you around!
+                        </p>
+                        <a href="tel:+910000000000"
+                            class="inline-block min-w-[150px] max-w-[480px] cursor-pointer rounded-md h-12 px-6 bg-[var(--secondary-color)] text-[var(--primary-color)] text-base font-bold leading-[48px] tracking-wide shadow-xl hover:bg-yellow-400 transform hover:scale-105 transition-all duration-300 ease-in-out">
+                            Book a Visit Now
+                        </a>
+                    </div>
+                </section>
+            </main>
+            
+            <!-- Footer -->
+            <footer class="bg-gray-800 text-gray-300 py-12">
+                <div class="container mx-auto px-4 text-center">
+                    <h3 class="text-2xl font-bold text-white mb-2">Acconite PG</h3>
+                    <p class="mb-4">Near JLN Medical College, Ajmer, Rajasthan</p>
+                    <div class="flex justify-center gap-6 mb-6">
+                        <a href="tel:+910000000000" class="hover:text-white transition-colors">Call Us</a>
+                        <span class="text-gray-500">|</span>
+                        <a href="mailto:contact@acconitepg.com" class="hover:text-white transition-colors">Email Us</a>
+                        <span class="text-gray-500">|</span>
+                        <a href="https://wa.me/910000000000" target="_blank" rel="noopener noreferrer"
+                            class="hover:text-white transition-colors">WhatsApp</a>
+                    </div>
+                    <p class="text-sm">© 2024 Acconite PG. All rights reserved.</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+    
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 bg-black/90 flex items-center justify-center z-[100] hidden lightbox-fade-in">
+        <button id="lightbox-close" class="absolute top-6 right-6 text-white text-5xl font-bold">&times;</button>
+        <img id="lightbox-image" src="" alt="Enlarged Gallery Image" class="max-w-[90%] max-h-[85%] object-contain">
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const header = document.getElementById('header');
+            const menuBtn = document.getElementById('menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if(header) {
+                header.classList.add('scrolled');
+            }
+            
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Lightbox functionality
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImage = document.getElementById('lightbox-image');
+            const lightboxClose = document.getElementById('lightbox-close');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            galleryItems.forEach(item => {
+                item.addEventListener('click', e => {
+                    e.preventDefault();
+                    const imageUrl = item.getAttribute('href');
+                    lightboxImage.setAttribute('src', imageUrl);
+                    lightbox.classList.remove('hidden');
+                });
+            });
+
+            function closeLightbox() {
+                lightbox.classList.add('hidden');
+                lightboxImage.setAttribute('src', ''); // Clear image src
+            }
+
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightbox.addEventListener('click', e => {
+                // Close if clicking on the background, not the image itself
+                if (e.target === lightbox) {
+                    closeLightbox();
+                }
+            });
+
+             // Close lightbox with Escape key
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
+                    closeLightbox();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

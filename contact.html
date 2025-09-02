@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&amp;family=Poppins:wght@400;500;700;900&amp;family=Lato:wght@400;700&amp;family=Nunito+Sans:wght@400;700&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Google Material Symbols for icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>Contact Us | Acconite PG in Ajmer</title>
+    <meta name="description"
+        content="Contact Acconite PG to inquire about vacancies, schedule a visit, or ask any questions. Reach us by phone, WhatsApp, email, or our contact form.">
+    <link
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>"
+        rel="icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style type="text/tailwindcss">
+        :root {
+            --primary-color: #0a2647;
+            --secondary-color: #ffb100;
+        }
+        body {
+            font-family: "Nunito Sans", sans-serif;
+            color: var(--primary-color);
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: "Montserrat", sans-serif;
+        }
+        header.scrolled {
+            @apply bg-white/95 backdrop-blur-sm shadow-lg;
+        }
+        .form-input, .form-textarea {
+            @apply mt-2 block w-full rounded-lg border-gray-300 bg-white shadow-sm focus:border-[var(--secondary-color)] focus:ring focus:ring-[var(--secondary-color)] focus:ring-opacity-50;
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917976897787" target="_blank" rel="noopener noreferrer"
+        class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-transform transform hover:scale-110">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 24 24" fill="currentColor">
+             <path
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.31 20.6C8.75 21.42 10.36 21.88 12.04 21.88C17.5 21.88 21.95 17.43 21.95 11.97C21.95 9.3 20.92 6.81 19.13 4.99C17.35 3.21 14.86 2.13 12.19 2.13L12.04 2Z" />
+        </svg>
+    </a>
+
+    <div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- Header -->
+            <header id="header"
+                class="fixed top-0 left-0 right-0 z-40 flex items-center justify-between whitespace-nowrap px-4 sm:px-10 py-3 transition-all duration-300">
+                <a href="index.html" class="flex items-center gap-3 text-[var(--primary-color)]">
+                    <svg class="h-8 w-8 text-[var(--secondary-color)]" fill="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L1 9L12 16L23 9L12 2ZM12 17.5L3 11.5L12 5.5L21 11.5L12 17.5Z"></path>
+                    </svg>
+                    <h2 class="text-2xl font-bold">Acconite PG</h2>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center gap-8">
+                    <nav class="flex items-center gap-6 text-base font-medium text-[var(--primary-color)]">
+                        <a class="hover:text-[var(--secondary-color)] transition-colors" href="index.html">Home</a>
+                        <a class="hover:text-[var(--secondary-color)] transition-colors" href="about.html">About Us</a>
+                        <a class="hover:text-[var(--secondary-color)] transition-colors" href="facilities.html">Facilities</a>
+                        <a class="hover:text-[var(--secondary-color)] transition-colors" href="gallery.html">Gallery</a>
+                        <a class="text-[var(--secondary-color)] font-semibold" href="contact.html">Contact Us</a>
+                    </nav>
+                    <a href="#contact-form"
+                        class="flex min-w-[100px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-6 bg-[var(--secondary-color)] text-[var(--primary-color)] text-base font-bold shadow-lg hover:bg-yellow-500 transition-colors">
+                        <span class="truncate">Schedule a Visit</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-[var(--primary-color)] focus:outline-none">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </header>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden fixed top-[68px] left-0 w-full bg-white shadow-lg z-30">
+                <nav class="flex flex-col items-center gap-4 text-base font-medium text-[var(--primary-color)] p-5">
+                    <a class="hover:text-[var(--secondary-color)] transition-colors" href="index.html">Home</a>
+                    <a class="hover:text-[var(--secondary-color)] transition-colors" href="about.html">About Us</a>
+                    <a class="hover:text-[var(--secondary-color)] transition-colors" href="facilities.html">Facilities</a>
+                    <a class="hover:text-[var(--secondary-color)] transition-colors" href="gallery.html">Gallery</a>
+                    <a class="text-[var(--secondary-color)] font-semibold" href="contact.html">Contact Us</a>
+                    <a href="#contact-form"
+                        class="w-full text-center mt-2 flex min-w-[100px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-6 bg-[var(--secondary-color)] text-[var(--primary-color)] text-base font-bold shadow-lg hover:bg-yellow-500 transition-colors">
+                        <span class="truncate">Schedule a Visit</span>
+                    </a>
+                </nav>
+            </div>
+
+            <main class="flex-1 pt-16">
+                 <!-- Main Content Section -->
+                <section class="py-16 sm:py-24">
+                    <div class="container mx-auto px-6">
+                        <div class="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-24">
+                            <!-- Contact Info Column -->
+                            <div class="flex flex-col justify-center">
+                                <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">Get in Touch</h1>
+                                <p class="mt-4 text-lg text-gray-600">
+                                    We're here to assist you. Reach out with any questions or to schedule a visit to our premium boys' accommodation.
+                                </p>
+                                <div class="mt-12 space-y-8">
+                                    <div class="flex items-start gap-4">
+                                        <div class="flex size-12 items-center justify-center rounded-full bg-[var(--secondary-color)]/20 text-[var(--primary-color)]">
+                                            <span class="material-symbols-outlined">call</span>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-lg font-semibold">Phone</h3>
+                                            <a class="text-gray-600 hover:text-[var(--secondary-color)] hover:underline" href="tel:+910000000000">+91-000-000-0000</a>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div class="flex size-12 items-center justify-center rounded-full bg-[var(--secondary-color)]/20 text-[var(--primary-color)]">
+                                            <span class="material-symbols-outlined">chat</span>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-lg font-semibold">WhatsApp</h3>
+                                            <a class="text-gray-600 hover:text-[var(--secondary-color)] hover:underline" href="https://wa.me/910000000000" target="_blank">+91-000-000-0000</a>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div class="flex size-12 items-center justify-center rounded-full bg-[var(--secondary-color)]/20 text-[var(--primary-color)]">
+                                            <span class="material-symbols-outlined">mail</span>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-lg font-semibold">Email</h3>
+                                            <a class="text-gray-600 hover:text-[var(--secondary-color)] hover:underline" href="mailto:info@acconitepg.com">info@acconitepg.com</a>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div class="flex size-12 items-center justify-center rounded-full bg-[var(--secondary-color)]/20 text-[var(--primary-color)]">
+                                            <span class="material-symbols-outlined">location_on</span>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-lg font-semibold">Address</h3>
+                                            <p class="text-gray-600">Acconite PG, Near JLN Medical College, Ajmer, Rajasthan, 305001</p>
+                                            <a class="mt-1 inline-block text-sm font-semibold text-[var(--secondary-color)] hover:underline" href="https://maps.google.com/?q=JLN+Medical+College,+Ajmer" target="_blank">Get Directions
+                                                <span class="material-symbols-outlined text-sm align-middle">arrow_forward</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Contact Form Column -->
+                            <div class="rounded-2xl bg-gray-50 p-8 shadow-lg sm:p-12" id="contact-form">
+                                <h2 class="text-2xl font-bold sm:text-3xl">Schedule a Visit</h2>
+                                <p class="mt-2 text-gray-600">Fill out the form below and we'll get back to you shortly.</p>
+                                <form class="mt-8 space-y-6">
+                                    <div>
+                                        <label class="text-sm font-semibold text-gray-700" for="name">Name</label>
+                                        <input class="form-input" id="name" placeholder="Enter your name" type="text" />
+                                    </div>
+                                    <div>
+                                        <label class="text-sm font-semibold text-gray-700" for="phone">Phone Number</label>
+                                        <input class="form-input" id="phone" placeholder="Enter your phone number" type="tel" />
+                                    </div>
+                                    <div>
+                                        <label class="text-sm font-semibold text-gray-700" for="email">Email</label>
+                                        <input class="form-input" id="email" placeholder="Enter your email" type="email" />
+                                    </div>
+                                    <div>
+                                        <label class="text-sm font-semibold text-gray-700" for="message">Message</label>
+                                        <textarea class="form-textarea" id="message" placeholder="Enter your message" rows="4"></textarea>
+                                    </div>
+                                    <div>
+                                        <button class="w-full rounded-lg bg-[var(--secondary-color)] px-6 py-3 text-base font-bold text-[var(--primary-color)] shadow-md transition-transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-[var(--secondary-color)] focus:ring-offset-2" type="submit">
+                                            Send Message
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+            
+            <!-- Footer -->
+            <footer class="bg-gray-800 text-gray-300 py-12">
+                <div class="container mx-auto px-4 text-center">
+                    <h3 class="text-2xl font-bold text-white mb-2">Acconite PG</h3>
+                    <p class="mb-4">Near JLN Medical College, Ajmer, Rajasthan</p>
+                    <div class="flex justify-center gap-6 mb-6">
+                        <a href="tel:+917976897787" class="hover:text-white transition-colors">Call Us</a>
+                        <span class="text-gray-500">|</span>
+                        <a href="mailto:contact@acconitepg.com" class="hover:text-white transition-colors">Email Us</a>
+                        <span class="text-gray-500">|</span>
+                        <a href="https://wa.me/917976897787" target="_blank" rel="noopener noreferrer"
+                            class="hover:text-white transition-colors">WhatsApp</a>
+                    </div>
+                    <p class="text-sm">© 2024 Acconite PG. All rights reserved.</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const header = document.getElementById('header');
+            const menuBtn = document.getElementById('menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if(header) {
+                header.classList.add('scrolled');
+            }
+            
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    // Check if the link is an anchor on the same page
+                    if (link.getAttribute('href').startsWith('#')) {
+                        // e.preventDefault(); // Optional: if you want to handle scrolling smoothly yourself
+                        mobileMenu.classList.add('hidden');
+                        // const targetId = link.getAttribute('href');
+                        // document.querySelector(targetId).scrollIntoView({ behavior: 'smooth' });
+                    } else {
+                         mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
